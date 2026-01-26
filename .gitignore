@@ -24,4 +24,5 @@ dist-ssr
 *.sw?
 
 # vitepress cache
-.vitepress/cache
+docs/.vitepress/cache
+tmp
