@@ -88,7 +88,7 @@ export default defineConfig({
     },
     nav: [
       { text: "首页", link: "/" },
-      { text: "文档", link: "/reference/config", activeMatch: "/[文档]/" },
+      { text: "文档", link: "/reference", activeMatch: "/[文档]/" },
     ],
     search: {
       provider: "local",

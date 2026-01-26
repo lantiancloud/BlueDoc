@@ -301,8 +301,7 @@ export const teekConfig = defineTeekConfig({
     {
       title: "内部链接",
       links: [
-        { name: "快速开始", link: "/guide/quickstart" },
-        { name: "配置简介", link: "/reference/config" },
+        { name: "文档", link: "/reference" },
       ],
     },
   ],
